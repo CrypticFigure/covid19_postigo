@@ -69,13 +69,13 @@ async function createChart() {
                         display: true,
                         text: 'State',     // x-axis title
                         font: {                   // font properties
-                            size: 18
+                            size: 17
                         },
                         color: "rgba(60, 90, 70, 1)"
                     },
                     ticks: {                      // x-axis tick mark properties
                     font: {
-                        size: 14  
+                        size: 13  
                     },
                     color: "rgba(60, 90, 70, 1)"
                     },
@@ -88,14 +88,14 @@ async function createChart() {
                         display: true,                          
                         text: 'Number of Positive Cases',     // y-axis title
                         font: {
-                            size: 18
+                            size: 17
                         },
                         color: "rgba(60, 90, 70, 1)"
                     },
                     ticks: {    
                         maxTicksLimit: data.positive.length/10,        // Limit # of tick marks
                         font: {
-                            size: 14
+                            size: 13
                         },
                         color: "rgba(60, 90, 70, 1)"
                     },
@@ -109,7 +109,7 @@ async function createChart() {
                     display: true,
                     text: 'COVID-19 Cases by State',
                     font: {
-                        size: 25
+                        size: 24
                     },
                     color: "rgba(60, 90, 70, 1)",
                     padding: {
